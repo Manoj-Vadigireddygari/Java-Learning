@@ -3,7 +3,6 @@
   <component name="ProjectModuleManager">
     <modules>
       <module fileurl="file://$PROJECT_DIR$/Java Learning.iml" filepath="$PROJECT_DIR$/Java Learning.iml" />
-      <module fileurl="file://$PROJECT_DIR$/JavaTesting/JavaTesting.iml" filepath="$PROJECT_DIR$/JavaTesting/JavaTesting.iml" />
     </modules>
   </component>
 </project>
